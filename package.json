@@ -1,0 +1,59 @@
+{
+  "name": "agentdiet",
+  "version": "0.1.0",
+  "description": "Audit and reversibly trim the startup context overhead of coding agents (Claude Code, Codex CLI, Cursor, Gemini CLI, OpenCode). 100% local, zero telemetry.",
+  "license": "MIT",
+  "author": "Tolotra Rakotondravony",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rktdev/agentdiet.git"
+  },
+  "homepage": "https://github.com/rktdev/agentdiet#readme",
+  "bugs": {
+    "url": "https://github.com/rktdev/agentdiet/issues"
+  },
+  "type": "module",
+  "bin": {
+    "agentdiet": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "cli",
+    "mcp",
+    "claude-code",
+    "codex",
+    "cursor",
+    "gemini-cli",
+    "opencode",
+    "context-window",
+    "tokens",
+    "agents"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "gpt-tokenizer": "^4.1.2",
+    "jsonc-parser": "^3.3.1",
+    "smol-toml": "^1.9.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.43",
+    "tsup": "^8.5.1",
+    "typescript": "~5.9.3",
+    "vitest": "^3.2.7"
+  }
+}
