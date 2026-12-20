@@ -8,7 +8,7 @@ Measure and trim the context your coding agents load before you type a single pr
 - **Honest numbers.** File-based tokens are *measured* with a local tokenizer. MCP tokens are *estimated* and always marked `~`.
 - **Dry run by default.** Nothing is written without `--apply`. `agentdiet restore --latest` undoes any change byte-for-byte.
 
-![agentdiet share card](docs/demo-card.png)
+![agentdiet](docs/social-preview.png)
 
 ## Quick start
 
@@ -24,6 +24,8 @@ npx agentdiet card             # write agentdiet-card.png (1200x630) for X / Git
 Requires Node.js 20 or newer.
 
 ## Example
+
+![agentdiet terminal demo](docs/terminal-demo.png)
 
 `npx agentdiet scan --demo` (excerpt):
 
