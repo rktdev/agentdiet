@@ -23,6 +23,14 @@ npx agentdiet card             # write agentdiet-card.png (1200x630) for X / Git
 
 Requires Node.js 20 or newer.
 
+## Use as an Agent Skill
+
+```sh
+npx skills add rktdev/agentdiet
+```
+
+Or copy `skills/agentdiet/SKILL.md` into `.cursor/skills/agentdiet/` or `.claude/skills/agentdiet/`. The skill audits first and trims only after you confirm.
+
 ## Example
 
 ![agentdiet terminal demo](docs/terminal-demo.png)
